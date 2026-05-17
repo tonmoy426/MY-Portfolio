@@ -45,7 +45,7 @@ h1, h2, h3 {
 }
 
 .section-title h2 {
-    color: var(--dark);
+    color: #2d3436;
     display: inline-block;
     position: relative;
     padding-bottom: 15px;
@@ -59,7 +59,7 @@ h1, h2, h3 {
     transform: translateX(-50%);
     width: 70px;
     height: 4px;
-    background: var(--primary);
+    background: #6c5ce7;
     border-radius: 2px;
 }
 
@@ -69,31 +69,31 @@ h1, h2, h3 {
    ===================================================== */
 .btn-custom {
     display: inline-block;
-    background: var(--primary);
+    background: #6c5ce7;
     color: #fff;
     padding: 12px 35px;
     border-radius: 30px;
-    border: 2px solid var(--primary);
+    border: 2px solid #6c5ce7;
     font-weight: 600;
     text-decoration: none;
-    transition: var(--transition);
+    transition: all 0.3s ease;
 }
 
 .btn-custom:hover {
     background: transparent;
-    color: var(--secondary);
-    border-color: var(--secondary);
+    color: #00cec9;
+    border-color: #00cec9;
     transform: translateY(-3px);
 }
 
 .btn-submit {
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: #6c5ce7;
     color: #fff;
     padding: 12px 40px;
     border: none;
     border-radius: 30px;
     font-weight: 600;
-    transition: var(--transition);
+    transition: all 0.3s ease;
 }
 
 .btn-submit:hover {
@@ -109,7 +109,7 @@ h1, h2, h3 {
 .navbar {
     background: rgba(45, 52, 54, 0.95) !important;
     padding: 15px 0;
-    transition: var(--transition);
+    transition: all 0.3s ease;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -120,7 +120,7 @@ h1, h2, h3 {
 }
 
 .navbar-brand span {
-    color: var(--secondary);
+    color: #00cec9;
 }
 
 .navbar-nav .nav-link {
@@ -128,8 +128,8 @@ h1, h2, h3 {
     font-weight: 500;
     margin: 0 10px;
     padding: 8px 15px !important;
-    border-radius: var(--radius-sm);
-    transition: var(--transition);
+    border-radius: 5px;
+    transition: all 0.3s ease;
     position: relative;
 }
 
@@ -140,21 +140,18 @@ h1, h2, h3 {
     left: 50%;
     width: 0;
     height: 2px;
-    background: var(--secondary);
-    transition: var(--transition);
+    background: #00cec9;
+    transition: all 0.3s ease;
 }
 
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
-    color: var(--secondary) !important;
+    color: #00cec9 ;
     background-color: rgba(255, 255, 255, 0.1);
     transform: translateY(-2px);
 }
 
-.navbar-nav .nav-link:hover::after {
-    width: 80%;
-    left: 10%;
-}
+
 
 
 /* =====================================================
@@ -164,11 +161,10 @@ h1, h2, h3 {
     background-size: cover;
     background-position: center;
     padding: 150px 0 80px;
-    color: #fff;
+    color: #6c5ce7;
     text-align: center;
 }
 
-/* Page-specific background images */
 .page-title--about {
     background-image:
         linear-gradient(135deg, rgba(108, 92, 231, 0.9), rgba(0, 206, 201, 0.9)),
@@ -267,12 +263,12 @@ h1, h2, h3 {
    ===================================================== */
 .about-img {
     width: 100%;
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
 .about-content h3 {
-    color: var(--primary);
+    color: #6c5ce7;
     margin-bottom: 20px;
 }
 
@@ -283,21 +279,21 @@ h1, h2, h3 {
 .mv-card {
     background: #fff;
     padding: 40px 30px;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     text-align: center;
-    transition: var(--transition);
+    transition: all 0.3s ease;
     height: 100%;
 }
 
 .mv-card:hover {
     transform: translateY(-10px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
 }
 
 .mv-card i {
     font-size: 3rem;
-    color: var(--primary);
+    color: #6c5ce7;
     margin-bottom: 20px;
 }
 
@@ -306,30 +302,29 @@ h1, h2, h3 {
    SERVICE CARDS (shared: Home + Services page)
    ===================================================== */
 .service-bg {
-    background: var(--light);
+    background: #f8f9fa;
 }
 
 .service-card {
     background: #fff;
     padding: 35px 25px;
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     text-align: center;
-    transition: var(--transition);
+    transition: all 0.3s ease;
     border-bottom: 4px solid transparent;
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
     height: 100%;
 }
 
 .service-card:hover {
-    border-bottom-color: var(--primary);
     transform: translateY(-10px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
 }
 
 .service-icon {
     width: 80px;
     height: 80px;
-    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    background: #6c5ce7;
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -346,8 +341,8 @@ h1, h2, h3 {
 .testimonial-card {
     background: #fff;
     padding: 30px;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     margin: 15px;
     margin-top: 150px;
     text-align: center;
@@ -360,7 +355,7 @@ h1, h2, h3 {
     margin: 0 auto 15px;
     -o-object-fit: cover;
        object-fit: cover;
-    border: 4px solid var(--primary);
+    border: 4px solid #6c5ce7;
 }
 
 .testimonial-card .stars {
@@ -374,12 +369,12 @@ h1, h2, h3 {
    ===================================================== */
 .bio-img {
     width: 100%;
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
 .bio-content h3 {
-    color: var(--primary);
+    color: #6c5ce7;
 }
 
 .bio-content ul {
@@ -392,7 +387,7 @@ h1, h2, h3 {
 }
 
 .bio-content ul li i {
-    color: var(--secondary);
+    color: #00cec9;
     margin-right: 10px;
 }
 
@@ -415,7 +410,7 @@ h1, h2, h3 {
 }
 
 .progress-bar {
-    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    background: #6c5ce7;
 }
 
 
@@ -425,13 +420,13 @@ h1, h2, h3 {
 .info-card {
     background: #fff;
     padding: 30px;
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-md);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     height: 100%;
 }
 
 .info-card h4 {
-    color: var(--primary);
+    color: #6c5ce7;
     margin-bottom: 20px;
 }
 
@@ -450,7 +445,7 @@ h1, h2, h3 {
 }
 
 .info-card ul li strong {
-    color: var(--dark);
+    color: #2d3436;
     display: inline-block;
     min-width: 120px;
 }
@@ -470,7 +465,7 @@ h1, h2, h3 {
     top: 0;
     bottom: 0;
     width: 2px;
-    background: var(--primary);
+    background: #6c5ce7;
 }
 
 .timeline-item {
@@ -480,12 +475,12 @@ h1, h2, h3 {
 }
 
 .timeline-item h5 {
-    color: var(--primary);
+    color: #6c5ce7;
 }
 
 .timeline-item .year {
     display: inline-block;
-    background: var(--primary);
+    background: #6c5ce7;
     color: #fff;
     padding: 4px 12px;
     border-radius: 20px;
@@ -498,7 +493,7 @@ h1, h2, h3 {
    PORTFOLIO PAGE — SKILL TAGS
    ===================================================== */
 .skill-bg {
-    background: var(--light);
+    background: #f8f9fa;
 }
 
 .skill-tag {
@@ -507,18 +502,18 @@ h1, h2, h3 {
     padding: 10px 20px;
     margin: 5px;
     border-radius: 30px;
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
     font-weight: 500;
-    transition: var(--transition);
+    transition: all 0.3s ease;
 }
 
 .skill-tag i {
-    color: var(--primary);
+    color: #6c5ce7;
     margin-right: 8px;
 }
 
 .skill-tag:hover {
-    background: var(--primary);
+    background: #6c5ce7;
     color: #fff;
     transform: translateY(-3px);
 }
@@ -534,27 +529,26 @@ h1, h2, h3 {
 .cert-card {
     background: #fff;
     padding: 25px;
-    border-radius: var(--radius-md);
+    border-radius: 10px;
     text-align: center;
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
     cursor: pointer;
-    transition: var(--transition);
+    transition: all 0.3s ease;
     height: 100%;
 }
 
 .cert-card:hover {
-    box-shadow: var(--shadow-lg);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
 }
 
 .cert-card i {
     font-size: 3rem;
-    color: var(--primary);
+    color: #6c5ce7;
     margin-bottom: 15px;
 }
 
-/* Modal */
 .modal-header {
-    background: var(--primary);
+    background: #6c5ce7;
     color: #fff;
 }
 
@@ -568,24 +562,24 @@ h1, h2, h3 {
    SERVICES PAGE — CLIENTS
    ===================================================== */
 .client-section {
-    background: var(--light);
+    background: #f8f9fa;
 }
 
 .client-logo {
     background: #fff;
     padding: 30px;
-    border-radius: var(--radius-md);
+    border-radius: 10px;
     text-align: center;
     font-size: 1.5rem;
     font-weight: 700;
     color: #666;
-    box-shadow: var(--shadow-sm);
-    transition: var(--transition);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
 }
 
 .client-logo:hover {
     transform: translateY(-5px);
-    color: var(--primary);
+    color: #6c5ce7;
 }
 
 
@@ -595,24 +589,24 @@ h1, h2, h3 {
 .accordion-item {
     border: none;
     margin-bottom: 15px;
-    border-radius: var(--radius-md) !important;
-    box-shadow: var(--shadow-sm);
+    border-radius: 10px !important;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
 }
 
 .accordion-button {
-    border-radius: var(--radius-md) !important;
+    border-radius: 10px !important;
     font-weight: 600;
     padding: 18px 25px;
 }
 
 .accordion-button:not(.collapsed) {
-    background: var(--primary);
+    background: #6c5ce7;
     color: #fff;
 }
 
 .accordion-button:focus {
     box-shadow: none;
-    border-color: var(--primary);
+    border-color: #6c5ce7;
 }
 
 
@@ -622,10 +616,10 @@ h1, h2, h3 {
 .contact-info-box {
     background: #fff;
     padding: 30px;
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     text-align: center;
-    box-shadow: var(--shadow-md);
-    transition: var(--transition);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
     height: 100%;
 }
 
@@ -635,13 +629,13 @@ h1, h2, h3 {
 
 .contact-info-box i {
     font-size: 2.5rem;
-    color: var(--primary);
+    color: #6c5ce7;
     margin-bottom: 15px;
 }
 
 .contact-info-box h5 {
     margin-bottom: 10px;
-    color: var(--dark);
+    color: #2d3436;
 }
 
 
@@ -649,13 +643,13 @@ h1, h2, h3 {
    CONTACT PAGE — FORM
    ===================================================== */
 .form-bg {
-    background: var(--light);
+    background: #f8f9fa;
 }
 
 .contact-form {
     background: #fff;
     padding: 40px;
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
 }
 
@@ -667,13 +661,13 @@ h1, h2, h3 {
 }
 
 .form-control:focus {
-    border-color: var(--primary);
+    border-color: #6c5ce7;
     box-shadow: 0 0 0 0.2rem rgba(108, 92, 231, 0.15);
 }
 
 .form-label {
     font-weight: 600;
-    color: var(--dark);
+    color: #2d3436;
 }
 
 .error-msg {
@@ -698,9 +692,9 @@ h1, h2, h3 {
    CONTACT PAGE — MAP
    ===================================================== */
 .map-container {
-    border-radius: var(--radius-lg);
+    border-radius: 15px;
     overflow: hidden;
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
 }
 
 .map-container iframe {
@@ -715,13 +709,13 @@ h1, h2, h3 {
    FOOTER
    ===================================================== */
 footer {
-    background: var(--dark);
+    background: #2d3436;
     color: #fff;
-    padding: 50px 0 20px;
+    padding: 0px 0 20px;
 }
 
 footer h5 {
-    color: var(--secondary);
+    color: #00cec9;
     margin-bottom: 20px;
 }
 
@@ -730,11 +724,11 @@ footer a {
     text-decoration: none;
     display: block;
     margin-bottom: 8px;
-    transition: var(--transition);
+    transition: all 0.3s ease;
 }
 
 footer a:hover {
-    color: var(--secondary);
+    color: #00cec9;
     padding-left: 5px;
 }
 
@@ -747,11 +741,11 @@ footer a:hover {
     background: rgba(255, 255, 255, 0.1);
     border-radius: 50%;
     margin-right: 10px;
-    transition: var(--transition);
+    transition: all 0.3s ease;
 }
 
 .social-icons a:hover {
-    background: var(--primary);
+    background: #6c5ce7;
     transform: translateY(-3px);
     padding-left: 0;
 }
@@ -764,7 +758,7 @@ footer a:hover {
 }
 
 #datetime {
-    color: var(--secondary);
+    color: #00cec9;
     font-weight: 600;
 }
 
